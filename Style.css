@@ -72,17 +72,36 @@ form input:focus {
     box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
 }
 
+.user.details > div:last-of-type{
+    margin-top: 15px;
+}
+
 input[type="checkbox"] {
     width: auto;
     margin-right: 8px;
     transform: scale(1.2);
 }
+
+.checkbox-wrapper{
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
 .checkbox-label {
     display: flex;
     align-items: center;
     font-size: 0.9rem;
     color: #555;
-    margin-top: 5px;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    flex-shrink: 0;
+    cursor: pointer;
 }
 
 button{
@@ -112,6 +131,7 @@ button:hover{
     font-size: 14px;
     color: #777;
     margin-bottom: 16px;
+    margin-top: 10px;
 }
 
 .divider-text::before,
@@ -241,6 +261,15 @@ footer a:hover{
     
     p {
         font-size: 0.9rem;
+    }
+    
+    .checkbox-label{
+        font-size: 0.8rem;
+    }
+
+    .checkbox-label input[type+"checkbox"]{
+        width: 22px;
+        height: 22px;
     }
     
     .Social-icons i {
