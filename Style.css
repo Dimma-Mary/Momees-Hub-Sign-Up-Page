@@ -1,0 +1,271 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #344a72;
+    line-height: 1.6;
+    padding: 16px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    background-color: white;
+    border-radius: 3px;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1{
+    text-align: center;
+    padding-top: 15px;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+p{
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+form{
+    width: 100%;
+    margin: 0;
+}
+
+.user.details > div{
+    margin-bottom: 18px;
+}
+
+form label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.95em;
+    color: #555;
+    font-weight: 520;
+}
+
+form input{
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+    transform: scale(1.2);
+}
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background-color: rgb(97, 185, 114);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #4338ca;
+}
+
+.Divider{
+    text-align: center;
+    margin-top: 30 0px;
+}
+.divider-text{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 16px;
+}
+
+.divider-text::before,
+.divider-text::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #e5e5e5;
+
+}
+.divider-text::before{
+    margin-right: 15px;
+}
+
+.divider-text::after{
+    margin-left: 15px;
+}
+
+.Social-icons{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.Social-icons a{
+    text-decoration: none;
+}
+
+.Social-icons i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #e5e5e5;
+    border-radius: 50%;
+    color: #000;
+    font-size: 22px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.Social-icons i:hover{
+    background-color: #f0f0f0;
+}
+
+footer{
+    text-align: center;
+    font-size: 0.95em;
+    padding: 15px 0 5px;
+    color: #666;
+    border-top: 1px solid #eee;
+    margin-top: 15px;
+}
+
+footer a{
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+/*Media Queries for Responsiveness */
+@media(min-width: 481px) and (max-width: 768px){
+    body{
+        padding: 30px;
+    }
+    .container{
+        max-width: 450px;
+        padding: 35px;
+    }
+    h1{
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+    p{
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+    form input{
+        padding: 14px 16px;
+        font-size: 1.05rem;
+    }
+    button {
+        padding: 16px;
+        font-size: 1.05rem;
+    }
+    
+    .Social-icons {
+        gap: 30px;
+    }
+    
+    .Social-icons i {
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+    }
+    
+    .divider-text {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+        align-items: flex-start;
+        padding-top: 30px;
+    }
+    
+    .container {
+        padding: 25px;
+        border-radius: 8px;
+        max-width: 100%;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    p {
+        font-size: 0.9rem;
+    }
+    
+    .Social-icons i {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 320px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+    
+    .Social-icons {
+        gap: 15px;
+    }
+    
+    .Social-icons i {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+}
